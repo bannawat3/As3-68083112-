@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment & Lab 3 - Combined</title>
+    <link href="https://cdn.媒.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        /* --- ส่วนของ Assignment 3: พื้นหลัง Hero Patterns --- */
+        body {
+            background-color: #dfdbe5;
+            /* ลายพื้นหลัง (สามารถเปลี่ยนโค้ด SVG นี้ได้ตามชอบจาก heropatterns.com) */
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Sarabun', sans-serif;
+        }
+
+        /* --- ส่วนของ Lab 3: ตกแต่งกล่องเครื่องมือ --- */
+        .container-box {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            text-align: center;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        /* โจทย์ Assignment 3: h2 กำหนดสีตัวอักษร */
+        h2 {
+            color: #6a11cb; 
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .count {
+            display: block;
+            font-size: 6rem;
+            font-weight: bold;
+            color: #4a90e2;
+            margin: 20px 0;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 15px;
+            font-size: 18px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input[type="text"]:focus {
+            border-color: #4a90e2;
+            box-shadow: 0 0 10px rgba(74, 144, 226, 0.2);
+        }
+
+        .info-footer {
+            margin-top: 20px;
+            font-size: 1.1rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-box">
+       
+        <h2>68083112 บรรณวัชร บุญเปลี่ยม</h2>
+
+        <hr>
+
+        <p>นับจำนวนตัวอักษร</p>
+        <span class="count">0</span>
+        <input type="text" placeholder="พิมพ์ข้อความที่นี่...">
+
+        <div class="info-footer">
+            <p>ลำดับเลขที่: 00</p>
+        </div>
+    </div>
+
+    <script>
+        const input = document.querySelector("input");
+        const count = document.querySelector(".count");
+
+        input.addEventListener("keyup", () => {
+            // นับความยาวของตัวอักษรแล้วใส่ในคลาส count
+            count.innerHTML = input.value.length;
+        });
+    </script>
+
+</body>
+</html>
